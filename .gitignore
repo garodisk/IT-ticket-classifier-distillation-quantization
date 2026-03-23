@@ -1,0 +1,45 @@
+# Claude Code
+.claude/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Model checkpoints and outputs
+*.bin
+*.pt
+*.pth
+*.safetensors
+checkpoints/
+outputs/
+runs/
+
+# Logs
+*.log
+logs/
+wandb/
+tensorboard/
+
+# Environment
+.env
+.env.local
